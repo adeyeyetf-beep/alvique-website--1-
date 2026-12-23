@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvique LLC | Digital marketing services</title>
+<meta name="description" content="SEO, paid ads, social media, content and web design from Alvique LLC.">
+<meta property="og:title" content="Alvique LLC | Digital marketing services">
+<meta property="og:description" content="SEO, paid ads, social media, content and web design from Alvique LLC.">
+<meta name="theme-color" content="#2f1fd6">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<header>
+<a href="#top" class="brand"><img src="assets/logo-light.svg" alt="Alvique" width="148" height="32"></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#services">Services</a><a href="#process">Process</a><a href="#planner">Planner</a><a href="#faq">FAQ</a><a href="#contact" class="btn">Get a proposal</a></nav>
+<button id="theme" aria-label="Switch colour theme">◐</button>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="copy"><h1>Marketing that gets you noticed, then chosen.</h1>
+<p>Alvique plans and runs search, ads, social and web work that turns attention into enquiries.</p>
+<p class="actions"><a class="btn" href="#contact">Get a proposal</a><a class="btn ghost" href="#planner">Estimate your budget</a></p></div>
+<div class="stack" aria-hidden="true">
+<div class="card k1"><b>Search</b><span>“service near me”</span><i></i><i></i><i></i></div>
+<div class="card k2"><b>Social</b><span>This week’s posts</span><div class="tiles"><em></em><em></em><em></em></div></div>
+<div class="card k3"><b>Enquiries</b><svg viewBox="0 0 200 80"><path pathLength="1" d="M4 72 40 58 70 64 105 36 140 44 194 8"/></svg></div>
+<div class="pin">New lead</div></div>
+</section>
+<div class="ticker" aria-hidden="true"><div><span>SEO</span><span>Paid ads</span><span>Social media</span><span>Email</span><span>Content</span><span>Web design</span><span>Analytics</span><span>SEO</span><span>Paid ads</span><span>Social media</span><span>Email</span><span>Content</span><span>Web design</span><span>Analytics</span><span>SEO</span><span>Paid ads</span><span>Social media</span><span>Email</span><span>Content</span><span>Web design</span><span>Analytics</span><span>SEO</span><span>Paid ads</span><span>Social media</span><span>Email</span><span>Content</span><span>Web design</span><span>Analytics</span></div></div>
+<section id="services"><h2>What we do</h2><article class="svc c0" style="--i:0"><div><h3>Search engine optimisation</h3><p>Be found when people are already looking. We fix technical issues, plan content around real search terms and strengthen your local listings.</p></div><ul><li>Site audit and fixes</li><li>Keyword and content plan</li><li>Local business profile</li></ul></article><article class="svc c1" style="--i:1"><div><h3>Paid advertising</h3><p>Search and social campaigns with clear budgets, tested creative and tracking that shows which ads bring enquiries.</p></div><ul><li>Google and Meta ads</li><li>A/B tested creative</li><li>Conversion tracking</li></ul></article><article class="svc c2" style="--i:2"><div><h3>Social media marketing</h3><p>A consistent voice on the channels your customers use, planned ahead so posting never stalls.</p></div><ul><li>Monthly content calendar</li><li>Design and captions</li><li>Community replies</li></ul></article><article class="svc c3" style="--i:3"><div><h3>Content and email</h3><p>Articles, landing pages and email sequences that answer questions and bring people back.</p></div><ul><li>Blog and page copy</li><li>Welcome and nurture emails</li><li>Newsletter design</li></ul></article><article class="svc c4" style="--i:4"><div><h3>Web design and conversion</h3><p>Fast, mobile-friendly pages built around one job: turning visitors into leads.</p></div><ul><li>Landing pages</li><li>Speed improvements</li><li>Form and checkout testing</li></ul></article></section>
+<section id="process" class="band"><h2>How a project runs</h2><ol class="steps"><li><h3>Listen</h3><p>We learn your offer, customers, budget and what a good month looks like.</p></li><li><h3>Plan</h3><p>You get a channel plan with priorities, timeline and the numbers we will track.</p></li><li><h3>Launch</h3><p>We build the pages, creative and campaigns, and you approve them before they go live.</p></li><li><h3>Improve</h3><p>We report in plain language, keep what works and change what does not.</p></li></ol></section>
+<section id="planner"><h2>Plan your ad budget</h2><p>Move the sliders to see how budget, click cost and conversion rate affect leads. This is arithmetic on your assumptions, not a promise of results.</p>
+<div class="planner"><div>
+<label>Monthly ad spend <output></output><input type="range" id="spend" min="200" max="20000" step="100" value="2000" data-pre="$"></label>
+<label>Cost per click <output></output><input type="range" id="cpc" min="0.2" max="15" step="0.1" value="1.5" data-pre="$"></label>
+<label>Visitors who enquire <output></output><input type="range" id="rate" min="0.5" max="20" step="0.5" value="4" data-suf="%"></label></div>
+<div class="result" aria-live="polite"><p>Estimated visits <strong id="visits"></strong></p><p>Estimated leads <strong id="leads"></strong></p><p>Cost per lead <strong id="cpl"></strong></p><button class="btn" id="use">Send this plan to Alvique</button></div></div></section>
+<section id="faq"><h2>Questions</h2><details><summary>How much does it cost?</summary><p>It depends on your goals and channels. Tell us your budget and we will suggest a scope that fits it. Ad spend is separate from our fee.</p></details><details><summary>How soon will I see results?</summary><p>Paid ads can bring traffic within days. SEO and content usually take several months to build.</p></details><details><summary>Do you guarantee rankings or sales?</summary><p>No honest agency can. We commit to a clear plan, transparent reporting and steady testing.</p></details><details><summary>Do you work with small businesses?</summary><p>Yes. We can start with one channel and add more when it makes sense.</p></details><details><summary>Who owns the accounts and content?</summary><p>We recommend that ad accounts, analytics and your domain stay in your name. Final terms are set in your agreement.</p></details></section>
+<section id="contact" class="band"><div class="contact"><div><h2>Tell us what you want to grow</h2><p>Send a few details and we will reply by email.</p>
+<p><a href="mailto:alvique@gmail.com">alvique@gmail.com</a><br><a href="tel:+14423197099">+1 (442) 319-7099</a><br><a href="https://wa.me/14423197099" target="_blank" rel="noopener">Message on WhatsApp</a></p></div>
+<form id="form" action="https://formsubmit.co/alvique@gmail.com" method="POST">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Service<select name="service"><option>Not sure yet</option><option>Search engine optimisation</option><option>Paid advertising</option><option>Social media marketing</option><option>Content and email</option><option>Web design and conversion</option></select></label>
+<label>Your goals<textarea name="message" rows="4" required></textarea></label>
+<input type="hidden" name="_subject" value="New website enquiry">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+<button class="btn">Send enquiry</button><p id="status" role="status"></p></form></div></section>
+</main>
+<footer><img src="assets/logo-light.svg" alt="Alvique" width="148" height="32"><p>© <span id="year">2026</span> Alvique LLC</p><p><a href="privacy.html">Privacy policy</a></p></footer>
+<a id="up" href="#top" aria-label="Back to top">↑</a>
+<script src="script.js"></script>
+</body></html>
